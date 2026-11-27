@@ -1,0 +1,26 @@
+# segredos
+.env
+.env.*
+!.env.example
+
+# ambiente e caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# saídas de execução (contêm texto de clientes)
+runs/
+memoria/
+avaliacao/
+avaliacao_notebook/
+
+# cópias locais e saídas do notebook na raiz
+.backup_nb/
+/data/
+/chunks.json
+/embeddings.npz
+
+# documento interno de continuidade
+HANDOFF.md
